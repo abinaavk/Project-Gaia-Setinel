@@ -104,10 +104,10 @@ CLASS_MIN_AREA_FRAC = {0: 0.015, 1: 0.020, 2: 0.010}
 FRAME_SKIP = 1
 DISPLAY_SIZE = (900, 600)
 
-EMAIL_SENDER = "gaiasentinel@gmail.com"
-EMAIL_PASSWORD = "gkaebatusfvipaec"
+EMAIL_SENDER = ""
+EMAIL_PASSWORD = os.environ.get("GAIA_EMAIL_PASSWORD", "")
 EMAIL_FROM_NAME = "Gaia Sentinel Alerts"
-ALERT_RECIPIENT = "vain.blackmail@gmail.com"
+ALERT_RECIPIENT = ""
 ALERT_COOLDOWN = 60
 
 DRONES: List[Dict[str, Any]] = [
